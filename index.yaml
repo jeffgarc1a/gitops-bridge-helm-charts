@@ -1,5 +1,16 @@
 apiVersion: v1
 entries:
+  application-sets:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-04T18:16:34.423752093Z"
+    description: A Helm chart for Kubernetes
+    digest: ae9c9d9f16e5ba5fd801bc48a7a8fa96fb6978b1d9b04b209763be8813c47bd0
+    name: application-sets
+    type: application
+    urls:
+    - https://github.com/jeffgarc1a/gitops-bridge-helm-charts/releases/download/application-sets-0.1.0/application-sets-0.1.0.tgz
+    version: 0.1.0
   aws-ebs-csi-classes:
   - apiVersion: v2
     appVersion: 1.0.0
@@ -197,6 +208,17 @@ entries:
     urls:
     - https://github.com/gitops-bridge-dev/gitops-bridge-helm-charts/releases/download/crossplane-kubernetes-1.0.0/crossplane-kubernetes-1.0.0.tgz
     version: 1.0.0
+  fleet-secret:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-04T18:16:34.582320793Z"
+    description: A Helm chart for Kubernetes
+    digest: 87f03792c1e4e96556157ad9f982cd0ab275ec5093e567b178b4f0b27612235e
+    name: fleet-secret
+    type: application
+    urls:
+    - https://github.com/jeffgarc1a/gitops-bridge-helm-charts/releases/download/fleet-secret-0.1.0/fleet-secret-0.1.0.tgz
+    version: 0.1.0
   team:
   - apiVersion: v2
     created: "2024-07-28T18:12:25.118714025Z"
@@ -216,4 +238,4 @@ entries:
     urls:
     - https://github.com/gitops-bridge-dev/gitops-bridge-helm-charts/releases/download/team-1.0.0/team-1.0.0.tgz
     version: 1.0.0
-generated: "2025-02-10T23:36:57.833827426Z"
+generated: "2026-12-04T18:16:34.582381434Z"
